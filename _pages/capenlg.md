@@ -40,7 +40,7 @@ Research group based in Cape Town focused on natural language generation (NLG) f
 - [Katlego Makhubedu](https://za.linkedin.com/in/katlego-makhubedu). Research assistant. 2026: On linguistically-motivated approaches for noun classification
 - Génevieve Rachel Chikwanha. Research assistant. 2026: On LLMs for Afrikaaps
 - [Dylan Saayman, Connor Paton, Dean Sneddon](https://projects.cs.uct.ac.za/honsproj/cgi-bin/view/2026/paton_saayman_sneddon.zip/) CS. Hons. 2026. On: Adapting Large Language Models to African Languages
-- Phuthang Makhupane. MSc. (AI). 2026: Thesis: Developing Metrics to Measure the Bootstrapping Potential of NLP Resources between NCB Languages
+- Phuthang Makhupane. MSc. (AI). 2026: Thesis: Developing a Metric for Assessing the Bootstrapping Potential of Natural Language Processing Resources Between Bantu Languages
 - [Mandikudza Dangwa, Emma Van Der Berg, and Rector Ratsaka](https://projects.cs.uct.ac.za/honsproj/cgi-bin/view/2025/dangwa_ratsaka_vanderberg.zip/). CS Honours. 2025. On: Controlled Natural languages and models for research question authoring, scoring, and improvement
 - [Alexander van der Leek, Jonathan Mopp](https://projects.cs.uct.ac.za/honsproj/cgi-bin/view/2024/mopp_vanderleek.zip/). CS Honours. 2024. On: Comparing the utility of morphosyntactical data vs. semantics for noun classification
 - [Liam Talberg and Adam Vere](https://projects.cs.uct.ac.za/honsproj/cgi-bin/view/2023/talberg_vere.zip/). CS Honours. 2023. On: Comparing pre-trained models to template-based methods for automatic question generation
